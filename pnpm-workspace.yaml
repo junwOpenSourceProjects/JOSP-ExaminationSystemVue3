@@ -1,4 +1,45 @@
+packages:
+- .
+allowBuilds:
+  '@parcel/watcher': true
+  '@prisma/client': true
+  '@prisma/engines': true
+  '@swc/core': true
+  '@tailwindcss/oxide': true
+  bcrypt: true
+  better-sqlite3: true
+  bufferutil: true
+  core-js: true
+  core-js-pure: true
+  cpu-features: true
+  esbuild: true
+  fsevents: true
+  msw: true
+  node-libcurl: true
+  prisma: true
+  protobufjs: true
+  sharp: true
+  sqlite3: true
+  ssh2: true
+  unplugin-vue-components: true
+  unrs-resolver: true
+  utf-8-validate: true
+  vue-demi: true
+  workerd: true
+  zeromq: true
+minimumReleaseAgeExclude:
+- '@typescript-eslint/eslint-plugin@8.77.0'
+- '@typescript-eslint/parser@8.77.0'
+- '@typescript-eslint/project-service@8.77.0'
+- '@typescript-eslint/scope-manager@8.77.0'
+- '@typescript-eslint/tsconfig-utils@8.77.0'
+- '@typescript-eslint/type-utils@8.77.0'
+- '@typescript-eslint/types@8.77.0'
+- '@typescript-eslint/typescript-estree@8.77.0'
+- '@typescript-eslint/utils@8.77.0'
+- '@typescript-eslint/visitor-keys@8.77.0'
+- typescript-eslint@8.77.0
 overrides:
-  vue: "^3.5.0"
-  esbuild: "^0.28.1"
-  "glob@<10.5.0": "10.5.0"
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  minimatch@>=7.4.0 <=11.0.7: ^11.0.8
+  tar: ^8.1.12
