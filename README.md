@@ -4,7 +4,7 @@
 
 ## 项目简介
 
-JOSP-ExaminationSystemVue3 是一个基于 **Nuxt 4 + Vue 3 + TypeScript** 的在线考试信息管理系统前端。项目当前实现了登录、院校列表查询、学生分页查询等考试相关业务接口，为后端管理系统提供前端交互界面。
+JOSP-ExaminationSystemVue3 是一个基于 **Nuxt 4 + Vue 3 + TypeScript** 的考研成绩查询系统前端。**当前仅实现了首页落地页**（`app/pages/index.vue`，页面上的两个入口按钮尚未绑定交互）；登录、院校列表查询、学生分页查询等页面仍待实现。
 
 主要定位：
 
@@ -56,9 +56,9 @@ graph LR
 │   │   └── default.vue
 │   ├── pages/                   # Nuxt 页面路由
 │   │   └── index.vue
+│   ├── app.vue                  # Nuxt 根组件
 │   └── utils/                   # 工具函数
 │       └── request.js           # Axios 请求实例，baseURL 指向 /api
-├── app.vue                      # Nuxt 根组件
 ├── public/                      # 公共静态资源
 │   └── favicon.ico
 ├── .env.development             # 开发环境变量
@@ -83,7 +83,7 @@ graph LR
 ### 安装依赖
 
 ```bash
-cd /Users/junw/Documents/GitHub/ExaminationSystem/JOSP-ExaminationSystemVue3
+cd JOSP-ExaminationSystemVue3
 pnpm install
 ```
 
