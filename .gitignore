@@ -35,6 +35,7 @@ src.backup/
 .nuxt/
 .output/
 .nitro/
+.vite/
 .data/
 .cache/
 .vscode/
